@@ -1,0 +1,8 @@
+{
+  "name": "@sos/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts", "./charts": "./src/charts.tsx", "./styles.css": "./src/styles.css" },
+  "peerDependencies": { "react": "^19.0.0", "react-dom": "^19.0.0", "react-router-dom": "^7.0.0" }
+}

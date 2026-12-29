@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowLeftRight, BarChart3, Bell, BookOpen, CalendarCheck, CalendarDays, CalendarOff, GraduationCap, LayoutDashboard, Megaphone, PartyPopper, Radio, Settings as SettingsIcon, Users } from 'lucide-react';
 import { Link, Navigate, Route, Routes } from 'react-router-dom';
-import { LoginPage, NavGroup, RequireRole, Shell, useApi } from '@sos/shared';
+import { LoginPage, NavGroup, RequireRole, Shell, useApi } from './shared';
 import { Attendance } from './pages/Attendance';
 import { Classes } from './pages/Classes';
 import { Dashboard } from './pages/Dashboard';

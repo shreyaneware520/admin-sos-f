@@ -1,5 +1,5 @@
 import React from 'react';
-import { Banner, Button, Card, ChangePassword, Details, Field, Input, Loaded, PageHeader, save, useAction, useApi, useAuth } from '@sos/shared';
+import { Banner, Button, Card, ChangePassword, Details, Field, Input, Loaded, PageHeader, save, useAction, useApi, useAuth } from '../shared';
 
 function SchoolSettings({ settings }: { settings: Record<string, string> }) {
   const { busy, error, setError, run } = useAction();

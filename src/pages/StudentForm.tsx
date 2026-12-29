@@ -1,5 +1,5 @@
 import React from 'react';
-import { Banner, Button, dayKey, Dialog, Field, Input, save, Select, today, useAction, useApi } from '@sos/shared';
+import { Banner, Button, dayKey, Dialog, Field, Input, save, Select, today, useAction, useApi } from '../shared';
 
 export function StudentForm({ student, onClose }: { student?: any; onClose: () => void }) {
   const setup = useApi('/admin/classes');

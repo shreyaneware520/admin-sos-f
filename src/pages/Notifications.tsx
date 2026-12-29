@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Badge, Card, DataTable, Loaded, PageHeader, showDate, showDateTime, useApi } from '@sos/shared';
+import { Badge, Card, DataTable, Loaded, PageHeader, showDate, showDateTime, useApi } from '../shared';
 
 const sentence = (action = '') => { const words = action.replace(/_/g, ' ').toLowerCase(); return words.charAt(0).toUpperCase() + words.slice(1); };
 const link = 'text-sm font-medium text-brand hover:underline';

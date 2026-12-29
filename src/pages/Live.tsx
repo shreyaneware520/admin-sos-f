@@ -1,7 +1,7 @@
 import React from 'react';
 import { RefreshCw } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Badge, Banner, Button, Card, DataTable, Empty, Field, Input, LiveEvent, Loading, MapPoint, PageHeader, Photo, SearchBox, Select, showDate, showSeconds, showTime, Stats, StatusBadge, schoolDay, today, useLiveAttendance } from '@sos/shared';
+import { Badge, Banner, Button, Card, DataTable, Empty, Field, Input, LiveEvent, Loading, MapPoint, PageHeader, Photo, SearchBox, Select, showDate, showSeconds, showTime, Stats, StatusBadge, schoolDay, today, useLiveAttendance } from '../shared';
 
 export const SyncNote = ({ lastSync, error }: { lastSync?: string; error: string }) => (
   <span role="status" className="inline-flex items-center gap-2 text-sm text-muted">

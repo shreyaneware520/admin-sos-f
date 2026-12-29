@@ -1,7 +1,7 @@
 import React from 'react';
 import { UserPlus } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Avatar, Banner, Button, Card, DataTable, Loaded, PageHeader, SearchBox, StatusBadge, Tabs, useApi, useDebounced } from '@sos/shared';
+import { Avatar, Banner, Button, Card, DataTable, Loaded, PageHeader, SearchBox, StatusBadge, Tabs, useApi, useDebounced } from '../shared';
 import { StaffForm } from './staff';
 
 export function Teachers() {

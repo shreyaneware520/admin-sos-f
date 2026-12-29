@@ -1,5 +1,5 @@
 import React from 'react';
-import { AssignmentList, Badge, Button, Card, ClassSectionManager, DataTable, Empty, fileUrl, Loaded, MapPoint, PageHeader, Photo, ResultCard, showDate, Tabs, useApi } from '@sos/shared';
+import { AssignmentList, Badge, Button, Card, ClassSectionManager, DataTable, Empty, fileUrl, Loaded, MapPoint, PageHeader, Photo, ResultCard, showDate, Tabs, useApi } from '../shared';
 import { AllocationForm } from './staff';
 
 const parseMarks = (row: any) => { try { return { ...row, marks: JSON.parse(row.marks_json) }; } catch { return row; } };

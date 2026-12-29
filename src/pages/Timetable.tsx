@@ -1,6 +1,6 @@
 import React from 'react';
 import { Plus } from 'lucide-react';
-import { Banner, Button, Card, currentDay, DAYS, Dialog, Empty, Field, Input, Loaded, PageHeader, save, Select, Tabs, useAction, useApi, useConfirm } from '@sos/shared';
+import { Banner, Button, Card, currentDay, DAYS, Dialog, Empty, Field, Input, Loaded, PageHeader, save, Select, Tabs, useAction, useApi, useConfirm } from '../shared';
 import { classOptions, subjectOptions } from './staff';
 
 const slotState = (slot: any) => (!slot.is_absent_slot ? null : slot.substitute_teacher_id ? <span className="block text-sm font-medium text-brand">Substitute: {slot.substitute_teacher_name}</span> : <span className="block text-sm font-medium text-bad">Teacher absent</span>);

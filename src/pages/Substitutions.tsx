@@ -1,5 +1,5 @@
 import React from 'react';
-import { Badge, Banner, Button, Card, currentDay, DAYS, Empty, Field, Input, Loaded, PageHeader, save, Select, showDate, Tabs, today, useAction, useApi, useConfirm } from '@sos/shared';
+import { Badge, Banner, Button, Card, currentDay, DAYS, Empty, Field, Input, Loaded, PageHeader, save, Select, showDate, Tabs, today, useAction, useApi, useConfirm } from '../shared';
 
 function AffectedPeriod({ slot }: { slot: any }) {
   const { busy, error, run } = useAction();

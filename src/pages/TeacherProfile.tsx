@@ -1,7 +1,7 @@
 import React from 'react';
 import { FileUp, KeyRound, Pencil, Trash2, UserCheck, UserX } from 'lucide-react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { AttendancePhotoRow, Banner, Button, Card, countStatus, DataTable, Details, Empty, fileUrl, IconButton, Loaded, Loading, PageHeader, save, Select, showDate, Stats, StatusBadge, Tabs, useAction, useApi, useConfirm } from '@sos/shared';
+import { AttendancePhotoRow, Banner, Button, Card, countStatus, DataTable, Details, Empty, fileUrl, IconButton, Loaded, Loading, PageHeader, save, Select, showDate, Stats, StatusBadge, Tabs, useAction, useApi, useConfirm } from '../shared';
 import { AllocationForm, Credentials, CredentialsDialog, issuePassword, StaffForm } from './staff';
 
 const MAX_FILE = 4 * 1024 * 1024;

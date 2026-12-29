@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Banner, Button, Card, DataTable, dayKey, Field, Input, Loaded, PageHeader, save, SearchBox, Select, showDate, Stats, StatusBadge, Tabs, today, Toggle, useAction, useApi, useConfirm } from '@sos/shared';
+import { Banner, Button, Card, DataTable, dayKey, Field, Input, Loaded, PageHeader, save, SearchBox, Select, showDate, Stats, StatusBadge, Tabs, today, Toggle, useAction, useApi, useConfirm } from '../shared';
 
 function Processing({ data }: { data: any }) {
   const { busy, error, run } = useAction();

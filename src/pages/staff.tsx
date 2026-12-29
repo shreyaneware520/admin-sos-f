@@ -1,7 +1,7 @@
 // Forms and dialogs shared by the teacher list and the teacher profile.
 import React from 'react';
 import { Copy } from 'lucide-react';
-import { Banner, Button, dayKey, Dialog, Field, Input, save, Select, today, useAction, useApi } from '@sos/shared';
+import { Banner, Button, dayKey, Dialog, Field, Input, save, Select, today, useAction, useApi } from '../shared';
 
 export type Credentials = { name: string; employeeId: string; email: string; temporaryPassword: string };
 export async function issuePassword(employee: any): Promise<Credentials> {

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Plus, Trash2 } from 'lucide-react';
-import { Banner, Button, Dialog, Field, IconButton, Input, Loaded, NoticeCard, PageHeader, save, Select, Tabs, TextArea, today, Toggle, useAction, useApi, useConfirm } from '@sos/shared';
+import { Banner, Button, Dialog, Field, IconButton, Input, Loaded, NoticeCard, PageHeader, save, Select, Tabs, TextArea, today, Toggle, useAction, useApi, useConfirm } from '../shared';
 
 const AUDIENCES = [{ value: 'All', label: 'Everyone' }, 'Teachers', 'Students'];
 

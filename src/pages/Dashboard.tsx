@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Badge, Banner, Card, DataTable, Empty, Loaded, NoticeCard, PageHeader, Photo, showDate, showDateTime, showTime, Stats, today, useApi, useLiveAttendance, weekday } from '@sos/shared';
+import { Badge, Banner, Card, DataTable, Empty, Loaded, NoticeCard, PageHeader, Photo, showDate, showDateTime, showTime, Stats, today, useApi, useLiveAttendance, weekday } from '../shared';
 import { SyncNote } from './Live';
 
 const more = 'text-sm font-medium text-brand hover:underline';

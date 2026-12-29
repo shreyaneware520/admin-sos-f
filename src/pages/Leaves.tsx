@@ -1,5 +1,5 @@
 import React from 'react';
-import { Banner, Button, Card, DataTable, Loaded, PageHeader, save, showDate, StatusBadge, Tabs, useAction, useApi, useConfirm } from '@sos/shared';
+import { Banner, Button, Card, DataTable, Loaded, PageHeader, save, showDate, StatusBadge, Tabs, useAction, useApi, useConfirm } from '../shared';
 
 export function Leaves() {
   const query = useApi('/admin/leaves');

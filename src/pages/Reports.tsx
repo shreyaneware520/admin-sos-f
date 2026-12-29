@@ -1,8 +1,8 @@
 import React from 'react';
 import { flushSync } from 'react-dom';
 import { Download, Printer } from 'lucide-react';
-import { addDays, Banner, Button, byMonth, Card, countStatus, dayKey, DataTable, downloadCsv, Field, Input, Loaded, PageHeader, Select, showDate, showMonth, Stats, StatusBadge, toCsv, today, useApi } from '@sos/shared';
-import { PercentLine, StatusBars } from '@sos/shared/charts';
+import { addDays, Banner, Button, byMonth, Card, countStatus, dayKey, DataTable, downloadCsv, Field, Input, Loaded, PageHeader, Select, showDate, showMonth, Stats, StatusBadge, toCsv, today, useApi } from '../shared';
+import { PercentLine, StatusBars } from '../shared/charts';
 
 type Col = { label: string; key: string; kind?: 'date' | 'status' | 'number' };
 const REPORTS: Record<string, { label: string; dated: boolean; columns: Col[] }> = {

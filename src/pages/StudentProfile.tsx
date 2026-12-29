@@ -1,7 +1,7 @@
 import React from 'react';
 import { Pencil, Trash2 } from 'lucide-react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { AssignmentList, attendanceColumns, Banner, Button, Card, DataTable, Details, Empty, fileUrl, Loading, PageHeader, Photo, ResultCard, save, showDate, Stats, StatusBadge, Tabs, useAction, useApi, useConfirm } from '@sos/shared';
+import { AssignmentList, attendanceColumns, Banner, Button, Card, DataTable, Details, Empty, fileUrl, Loading, PageHeader, Photo, ResultCard, save, showDate, Stats, StatusBadge, Tabs, useAction, useApi, useConfirm } from '../shared';
 import { StudentForm } from './StudentForm';
 
 export function StudentProfile() {

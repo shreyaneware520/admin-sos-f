@@ -1,6 +1,6 @@
 import React from 'react';
 import { Pencil, Plus, Trash2 } from 'lucide-react';
-import { Banner, Button, dayKey, Dialog, Field, HolidayList, IconButton, Input, Loaded, PageHeader, save, Select, showDate, useAction, useApi, useConfirm } from '@sos/shared';
+import { Banner, Button, dayKey, Dialog, Field, HolidayList, IconButton, Input, Loaded, PageHeader, save, Select, showDate, useAction, useApi, useConfirm } from '../shared';
 
 function HolidayForm({ holiday, onClose }: { holiday?: any; onClose: () => void }) {
   const { busy, error, setError, run } = useAction();
